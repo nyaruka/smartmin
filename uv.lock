@@ -1,5 +1,5 @@
 version = 1
-revision = 5
+revision = 3
 requires-python = ">=3.12, <4.0"
 
 [[package]]
@@ -437,7 +437,7 @@ wheels = [
 
 [[package]]
 name = "smartmin"
-version = "6.2.3"
+version = "6.2.4"
 source = { editable = "." }
 dependencies = [
     { name = "django" },
